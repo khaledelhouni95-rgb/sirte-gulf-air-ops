@@ -673,8 +673,11 @@ textarea { resize: vertical; line-height: 1.6; }
 
 .logo-box-preview img { width: 100%; height: 100%; object-fit: contain; }
 
-/* Print / Save as PDF rules */
-@page { size: A4 portrait; margin: 10mm; }
+/* Print / Save as PDF rules — margin:0 removes browser URL/date headers & footers */
+@page {
+  size: A4 portrait;
+  margin: 0;
+}
 
 @media print {
   html, body {
@@ -688,13 +691,15 @@ textarea { resize: vertical; line-height: 1.6; }
   .no-print { display: none !important; }
   #print-mount { display: block !important; width: 100% !important; margin: 0 !important; padding: 0 !important; }
   .a4-sheet {
-    width: 100% !important;
-    min-height: 277mm !important;
-    padding: 4mm 6mm !important;
-    margin: 0 !important;
+    width: 210mm !important;
+    min-height: auto !important;
+    padding: 12mm 14mm !important;
+    margin: 0 auto !important;
     box-shadow: none !important;
     border: none !important;
     border-radius: 0 !important;
     transform: none !important;
+    box-decoration-break: clone !important;
+    -webkit-box-decoration-break: clone !important;
   }
 }

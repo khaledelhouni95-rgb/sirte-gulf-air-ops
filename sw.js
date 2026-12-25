@@ -1,4 +1,4 @@
-const CACHE_NAME = 'sga-aou-reports-v1';
+const CACHE_NAME = 'sga-aou-reports-v2';
 const APP_ASSETS = [
   './',
   './index.html',

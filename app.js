@@ -1214,7 +1214,7 @@ function autoFitPreviewOnMobile() {
 
 function printPDF() {
   document.getElementById('print-mount').innerHTML = getCurrentSheetHTML(false);
-  showToast('اختر الوجهة «حفظ بتنسيق PDF» بحجم ورق A4');
+  showToast('اختر «حفظ بتنسيق PDF» بحجم A4 — وأوقف «الرؤوس والتذييلات» إن ظهرت');
   setTimeout(() => window.print(), 150);
 }
 
@@ -1239,11 +1239,11 @@ function downloadStandaloneReportHTML() {
   .badge-sev-high { background:#fff7ed; color:#9a3412; border:1px solid #fdba74; }
   .badge-sev-critical { background:#fef2f2; color:#991b1b; border:1px solid #fecaca; }
   .avoid-break { break-inside:avoid; page-break-inside:avoid; }
-  @page { size:A4 portrait; margin:10mm; }
+  @page { size:A4 portrait; margin:0; }
   @media print {
-    body { background:#fff; padding:0; }
-    .bar { display:none; }
-    .a4-sheet { width:100%; min-height:277mm; box-shadow:none; padding:4mm 6mm; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    html, body { background:#fff !important; margin:0 !important; padding:0 !important; -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
+    .bar { display:none !important; }
+    .a4-sheet { width:210mm !important; min-height:auto !important; box-shadow:none !important; padding:12mm 14mm !important; margin:0 auto !important; box-decoration-break:clone !important; -webkit-box-decoration-break:clone !important; }
   }
 </style>
 </head>
