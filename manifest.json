@@ -1,0 +1,40 @@
+{
+  "name": "تقارير وحدة التشغيل الجوي — مطار خليج سرت الدولي",
+  "short_name": "التشغيل الجوي",
+  "description": "تطبيق رسمي لوحدة التشغيل الجوي بمطار خليج سرت الدولي لتسجيل تقارير المخالفات والشكاوى اليومية والدورية وإصدارها بصيغة PDF ومشاركتها عبر واتساب.",
+  "dir": "rtl",
+  "lang": "ar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#0c2340",
+  "background_color": "#f4f6f9",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "categories": ["business", "productivity", "utilities"]
+}
